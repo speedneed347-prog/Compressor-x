@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cx_background">#121212</color>
+    <color name="cx_surface">#1A1C1E</color>
+    <color name="cx_accent">#3AA69B</color>
+    <color name="cx_icon_bg">#131A20</color>
+</resources>
